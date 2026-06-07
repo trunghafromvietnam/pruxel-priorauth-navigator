@@ -1,0 +1,102 @@
+[
+  {
+    "policy_id": "POL-PREMERA-MRI-LUMBAR",
+    "payer": "Premera Blue Cross",
+    "procedure": "Lumbar Spine MRI",
+    "cpt_code": "72148",
+    "requirements": [
+      {
+        "criterion_id": "C1",
+        "description": "At least 6 weeks of conservative treatment completed"
+      },
+      {
+        "criterion_id": "C2",
+        "description": "Persistent symptoms despite treatment"
+      },
+      {
+        "criterion_id": "C3",
+        "description": "Clinical examination supports MRI necessity"
+      }
+    ]
+  },
+  {
+    "policy_id": "POL-REGENCE-MRI-CERVICAL",
+    "payer": "Regence BlueShield",
+    "procedure": "Cervical Spine MRI",
+    "cpt_code": "72141",
+    "requirements": [
+      {
+        "criterion_id": "C1",
+        "description": "Neck pain lasting longer than 6 weeks"
+      },
+      {
+        "criterion_id": "C2",
+        "description": "Failed physical therapy"
+      },
+      {
+        "criterion_id": "C3",
+        "description": "Neurological symptoms documented"
+      }
+    ]
+  },
+  {
+    "policy_id": "POL-UHC-KNEE-MRI",
+    "payer": "UnitedHealthcare",
+    "procedure": "Knee MRI",
+    "cpt_code": "73721",
+    "requirements": [
+      {
+        "criterion_id": "C1",
+        "description": "Persistent knee pain over 6 weeks"
+      },
+      {
+        "criterion_id": "C2",
+        "description": "Conservative treatment attempted"
+      },
+      {
+        "criterion_id": "C3",
+        "description": "Suspected ligament or meniscus injury"
+      }
+    ]
+  },
+  {
+    "policy_id": "POL-AETNA-SHOULDER-MRI",
+    "payer": "Aetna",
+    "procedure": "Shoulder MRI",
+    "cpt_code": "73221",
+    "requirements": [
+      {
+        "criterion_id": "C1",
+        "description": "Shoulder pain lasting at least 6 weeks"
+      },
+      {
+        "criterion_id": "C2",
+        "description": "Physical therapy completed"
+      },
+      {
+        "criterion_id": "C3",
+        "description": "Rotator cuff injury suspected"
+      }
+    ]
+  },
+  {
+    "policy_id": "POL-CIGNA-BRAIN-MRI",
+    "payer": "Cigna",
+    "procedure": "Brain MRI",
+    "cpt_code": "70551",
+    "requirements": [
+      {
+        "criterion_id": "C1",
+        "description": "Persistent neurological symptoms"
+      },
+      {
+        "criterion_id": "C2",
+        "description": "Physician evaluation completed"
+      },
+      {
+        "criterion_id": "C3",
+        "description": "Symptoms impact daily activities"
+      }
+    ]
+  }
+]

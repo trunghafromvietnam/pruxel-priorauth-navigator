@@ -1,0 +1,32 @@
+[
+  {
+    "case_id": "CASE-001",
+    "payer": "Premera Blue Cross",
+    "procedure": "Lumbar Spine MRI",
+    "clinical_note": "Patient reports low back pain radiating into left leg for four months. Completed six weeks of physical therapy and eight weeks of NSAID treatment. Symptoms remain unchanged. Positive straight leg raise test."
+  },
+  {
+    "case_id": "CASE-002",
+    "payer": "Regence BlueShield",
+    "procedure": "Cervical Spine MRI",
+    "clinical_note": "Patient has neck pain for three months with numbness in right arm. Completed physical therapy for eight weeks. Symptoms continue despite treatment."
+  },
+  {
+    "case_id": "CASE-003",
+    "payer": "UnitedHealthcare",
+    "procedure": "Knee MRI",
+    "clinical_note": "Patient injured knee during soccer. Persistent pain and instability for eight weeks. Physical therapy completed. Suspected meniscus tear."
+  },
+  {
+    "case_id": "CASE-004",
+    "payer": "Aetna",
+    "procedure": "Shoulder MRI",
+    "clinical_note": "Patient complains of shoulder pain for ten weeks. Physical therapy completed with minimal improvement. Provider suspects rotator cuff tear."
+  },
+  {
+    "case_id": "CASE-005",
+    "payer": "Cigna",
+    "procedure": "Brain MRI",
+    "clinical_note": "Patient experiences headaches, dizziness, and memory issues for two months. Symptoms interfere with work and daily activities. Neurological examination completed."
+  }
+]

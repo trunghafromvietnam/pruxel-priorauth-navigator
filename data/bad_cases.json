@@ -1,0 +1,14 @@
+[
+  {
+    "case_id": "BAD-001",
+    "payer": "Premera Blue Cross",
+    "procedure": "Lumbar Spine MRI",
+    "clinical_note": "Patient reports low back pain for two weeks. No physical therapy completed."
+  },
+  {
+    "case_id": "BAD-002",
+    "payer": "Regence BlueShield",
+    "procedure": "Cervical Spine MRI",
+    "clinical_note": "Patient reports neck discomfort. No neurological symptoms documented."
+  }
+]

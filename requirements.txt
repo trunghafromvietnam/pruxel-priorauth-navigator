@@ -1,0 +1,7 @@
+google-adk>=2.0
+google-genai
+pymongo[srv]
+streamlit
+pydantic>=2
+python-dotenv
+mcp
