@@ -32,13 +32,11 @@ def mongodb_toolset(read_only: bool = True) -> McpToolset:
     else:
         command, args = "npx", server_args
 
-    # Keep the full environment (PATH, SystemRoot, ...) so node/npx are found,
-    # then add the MongoDB connection string the MCP server reads.
     env = {**os.environ, "MDB_MCP_CONNECTION_STRING": uri}
 
     return McpToolset(
         connection_params=StdioConnectionParams(
             server_params=StdioServerParameters(command=command, args=args, env=env),
-            timeout=60,  # first run downloads the server via npx; give it room
+            timeout=60, 
         )
     )

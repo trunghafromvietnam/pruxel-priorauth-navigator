@@ -1,7 +1,9 @@
 """Pydantic schemas shared across agents and the orchestration layer.
 
 These models double as ADK `output_schema` definitions, so the field names and
-descriptions are written to guide Gemini's structured output.
+descriptions are written to guide Gemini's structured output. ID fields that the
+model occasionally leaves null (especially on incomplete cases) are Optional so
+one missing id never crashes a run.
 """
 
 from __future__ import annotations
@@ -39,7 +41,7 @@ class ClinicalFact(BaseModel):
 
 
 class ClinicalExtraction(BaseModel):
-    case_id: str
+    case_id: Optional[str] = None
     requested_procedure: RequestedProcedure
     diagnoses: List[Diagnosis] = Field(default_factory=list)
     clinical_facts: List[ClinicalFact] = Field(default_factory=list)
@@ -50,7 +52,7 @@ class ClinicalExtraction(BaseModel):
 # --- 2. Policy requirements (validated from policy_agent output) ------------
 
 class PolicyCriterion(BaseModel):
-    criterion_id: str
+    criterion_id: Optional[str] = None
     description: str
     requirement_type: Literal["required", "conditional", "informational"]
     condition: Optional[str] = None
@@ -59,7 +61,7 @@ class PolicyCriterion(BaseModel):
 
 
 class PolicyRequirements(BaseModel):
-    policy_id: str
+    policy_id: Optional[str] = None
     payer: str
     plan: Optional[str] = None
     procedure: str
@@ -71,7 +73,7 @@ class PolicyRequirements(BaseModel):
 # --- 3. Combined case assessment (decision_agent) ---------------------------
 
 class CriterionEvaluation(BaseModel):
-    criterion_id: str
+    criterion_id: Optional[str] = None
     verdict: Literal["met", "not_met", "unclear"]
     supporting_fact: Optional[str] = None
     rationale: str
@@ -85,13 +87,13 @@ class GapAnalysis(BaseModel):
 
 
 class Justification(BaseModel):
-    criterion_id: str
+    criterion_id: Optional[str] = None
     statement: str
     evidence_ref: Optional[str] = None
 
 
 class OutstandingItem(BaseModel):
-    criterion_id: str
+    criterion_id: Optional[str] = None
     needed: str
     priority: Literal["high", "medium", "low"]
 
@@ -104,7 +106,7 @@ class AuthorizationPacket(BaseModel):
 
 
 class Blocker(BaseModel):
-    criterion_id: str
+    criterion_id: Optional[str] = None
     issue: str
     severity: Literal["blocking", "advisory"]
 
@@ -118,7 +120,7 @@ class DecisionReport(BaseModel):
 
 class CaseAssessment(BaseModel):
     """Decision agent output: gap analysis + packet + decision in one object."""
-    case_id: str
+    case_id: Optional[str] = None
     gap_analysis: GapAnalysis
     authorization_packet: AuthorizationPacket
     decision_report: DecisionReport
